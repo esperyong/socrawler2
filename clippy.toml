@@ -1,0 +1,9 @@
+# Clippy configuration
+# Rust linting settings
+
+# Allow certain patterns
+avoid-breaking-exported-api = true
+msrv = "1.75"
+
+# Cognitive complexity threshold
+cognitive-complexity-threshold = 25

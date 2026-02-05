@@ -12,6 +12,7 @@ Auto-generated from all feature plans. Last updated: 2026-02-05
 - **Serialization**: serde + serde_json
 - **Encryption**: aes + cbc
 - **Error Handling**: thiserror + anyhow
+- **Video Remux**: ffmpeg (外部依赖，用于 TS→MP4 转封装)
 
 ## Project Structure
 

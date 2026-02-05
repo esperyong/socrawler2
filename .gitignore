@@ -1,0 +1,42 @@
+# Rust build artifacts
+/target/
+debug/
+release/
+*.rs.bk
+*.rlib
+
+# Cargo lock (optional for libraries, keep for binaries)
+# Cargo.lock  # Keep for CLI tools
+
+# Profiling
+*.prof*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Test coverage
+tarpaulin-report.html
+*.profraw
+*.profdata
+
+# Session cache (runtime data)
+.cache/
