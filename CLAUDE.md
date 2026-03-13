@@ -66,3 +66,5 @@ cargo run -- --help
 
 <!-- MANUAL ADDITIONS START -->
 <!-- MANUAL ADDITIONS END -->
+
+./socrawler https://surrit.com/6eb10f2d-1e29-41ab-9471-f06562f94e8a/1080p/video.m3u8 -c 50 -o video3.mp4 
